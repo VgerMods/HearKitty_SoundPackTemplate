@@ -1,4 +1,4 @@
-## Interface: 120105
+## Interface: 120107, 120200, 16001, 11509, 20506, 50504
 ## Dependencies: HearKitty
 ## Version: 1.5
 #	TODO: Choose the name that will display in the AddOns window in World of Warcraft.
